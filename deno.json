@@ -1,0 +1,45 @@
+{
+  "tasks": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "deno run -A --env .output/server/index.mjs"
+  },
+  "nodeModulesDir": "auto",
+  "vendor": true,
+  "imports": {
+    "@deno/vite-plugin": "npm:@deno/vite-plugin@^1.0.5",
+    "@hiogawa/vite-plugin-nitro": "npm:@hiogawa/vite-plugin-nitro@^0.0.2",
+    "@types/react": "npm:@types/react@^19.1.13",
+    "@types/react-dom": "npm:@types/react-dom@^19.1.9",
+    "@vitejs/plugin-react": "npm:@vitejs/plugin-react@latest",
+    "@vitejs/plugin-rsc": "npm:@vitejs/plugin-rsc@latest",
+    "react": "npm:react@^19.1.1",
+    "react-dom": "npm:react-dom@^19.1.1",
+    "rsc-html-stream": "npm:rsc-html-stream@^0.0.7",
+    "vite": "npm:rolldown-vite@latest",
+    "vite-plugin-inspect": "npm:vite-plugin-inspect@^11.3.3"
+  },
+  "compilerOptions": {
+    "lib": [
+      "dom",
+      "dom.asynciterable",
+      "dom.iterable",
+      "deno.ns"
+    ],
+    "jsx": "react-jsx",
+    "jsxImportSource": "react",
+    "jsxImportSourceTypes": "@types/react",
+    "types": [
+      "vite/client",
+      "@vitejs/plugin-rsc/types"
+    ],
+    "erasableSyntaxOnly": true,
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "skipLibCheck": true,
+    "verbatimModuleSyntax": true,
+    "moduleResolution": "Bundler",
+    "module": "ESNext"
+  }
+}
