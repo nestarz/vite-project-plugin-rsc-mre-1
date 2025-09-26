@@ -5,6 +5,11 @@ import { defineConfig } from "vite";
 import nitro from "@hiogawa/vite-plugin-nitro";
 import inspect from "vite-plugin-inspect";
 
+  process.on('uncaughtException', (error) => {
+  // handle error
+  console.error({error});
+})
+
 export default defineConfig({
   plugins: [
     deno(),
